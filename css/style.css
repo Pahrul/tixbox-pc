@@ -1,0 +1,140 @@
+.upload-area {
+  border: 2px dashed #6c757d;
+  background-color: #dee2e6;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.upload-area:hover {
+  background-color: #ced4da;
+}
+.upload-area input[type="file"] {
+  display: none;
+}
+.preview-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: none;
+}
+
+/* css login  */
+
+/* Gaya font kustom */
+
+body {
+  //font-family: "Courier New", Courier, monospace;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Layout dua kolom */
+.main-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  height: 100vh;
+}
+
+/* Bagian kiri (logo dan teks) */
+.brand-area {
+  text-align: center;
+}
+
+.brand-area img {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.tixbox-brand {
+  font-size: 3rem;
+  font-weight: bold;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.tixbox-slogan {
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+/* Kotak login */
+.login-container {
+  background-color: #d3d3d3;
+  padding: 25px 30px;
+  border-radius: 6px;
+  width: 280px;
+}
+
+.login-container h5 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.login-container input {
+  background-color: #a9a9a9;
+  border: none;
+  font-size: 14px;
+  color: #000;
+}
+
+.login-container input::placeholder {
+  color: #000;
+}
+
+.btn-tixbox-login {
+  background-color: #4169e1;
+  color: #fff;
+  border: none;
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.btn-tixbox-login:hover {
+  background-color: #315bd4;
+}
+
+.btn-tixbox-register {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.btn-tixbox-register:hover {
+  background-color: #218838;
+}
+
+.forgot-password {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  color: #0000ee;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+.text-divider {
+  text-align: center;
+  font-size: 13px;
+  margin: 8px 0;
+  color: #333;
+}
